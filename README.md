@@ -1,5 +1,10 @@
 # Codex Model Picker
 
+
+https://github.com/user-attachments/assets/8be31b38-5c22-459d-9c9b-41cbee2c559a
+
+
+
 A playful model picker with three models (Sol / Terra / Luna), five reasoning levels (Low → Pro), an ULTRA lever, and a trigger that always shows what you’ve picked.
 
 Each model’s thumb is a celestial body — **Sol → Sun**, **Terra → Earth**, **Luna → Moon** — with soft glows and spin. Flip on **ULTRA** and lightning crackles around the active body.
