@@ -1,6 +1,6 @@
 # Codex Model Picker
 
-https://github.com/nkcbuilds/codex-model-picker/releases/download/demo/demo.mp4
+https://github.com/nkcbuilds/codex-model-picker/raw/main/demo.mp4
 
 A playful model picker with three models (Sol / Terra / Luna), five reasoning levels (Low → Pro), an ULTRA lever, and a trigger that always shows what you’ve picked.
 
